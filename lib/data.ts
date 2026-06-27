@@ -13,3 +13,4 @@ export const suggestedPrompts = [
   "Quiz me on organic chemistry reactions",
   "Walk me through a calculus proof step-by-step",
 ];
+// idk
