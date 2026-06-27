@@ -14,3 +14,4 @@ export const suggestedPrompts = [
   "Walk me through a calculus proof step-by-step",
 ];
 // idk
+// works
