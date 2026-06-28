@@ -90,7 +90,7 @@ export default function ChatPage() {
   };
 
   return (
-    <div className="flex flex-col h-full max-w-2xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden border border-gray-200">
+    <div className="flex flex-col h-full max-w-2xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden border border-gray-300">
       {/* Header */}
       <header className="flex items-center gap-3 px-5 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
         <span className="text-3xl">{botAvatar}</span>
